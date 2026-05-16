@@ -12,6 +12,7 @@ class Employee(Base):
     employee_gmail = Column(String, unique=True)
     employee_code = Column(Integer, unique=True)
     password = Column(String)
+    role = Column(String, default="employee")
 
 class Item(Base):
     __tablename__ = "items"
@@ -22,8 +23,4 @@ class Item(Base):
     item_type = Column(String)
     item_quantity = Column(Integer)
     item_location = Column(String)
-    item_code = Column(String, unique=True)
-    item_name = Column(String)
-    item_type = Column(String)
-    item_quantity = Column(Integer)
-    item_location = Column(String)
+
